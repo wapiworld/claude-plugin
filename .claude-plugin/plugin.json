@@ -1,0 +1,14 @@
+{
+  "name": "wapiworld",
+  "description": "Inspect Wapiworld projects, WhatsApp sender health, recording policy and webhook health, and safely send one exactly confirmed text message.",
+  "version": "0.1.1",
+  "author": {
+    "name": "Waiterio LLC",
+    "email": "info@wapiworld.com",
+    "url": "https://app.wapiworld.com/"
+  },
+  "homepage": "https://app.wapiworld.com/developers#mcp",
+  "repository": "https://github.com/wapiworld/claude-plugin",
+  "license": "Apache-2.0",
+  "keywords": ["whatsapp", "messaging", "operations", "webhooks", "business"]
+}
